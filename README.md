@@ -5,4 +5,4 @@
   <img align="left" alt="Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.12.2/icons/gmail.svg" />
 </a>
 <br></br>
-<img align="left"  src="https://github-readme-stats.vercel.app/api?username=Liner03&count_private=true&show_icons=true" alt="Jackyu" />
+<img align="left"  src="https://github-readme-stats.vercel.app/api?username=Liner03&count_private=true&show_icons=true" alt="LIN" />
